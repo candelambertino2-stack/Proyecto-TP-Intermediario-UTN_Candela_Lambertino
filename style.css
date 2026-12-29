@@ -63,6 +63,7 @@ a{
     padding: 8px 16px;
     border: none;
     font-family: inherit;
+    margin-left: auto;
 }
 
 .button-openai{
@@ -73,4 +74,69 @@ a{
 .button-child{
     background-color: black;
     color: white;
+}
+
+.hero{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 64px 32px;
+}
+
+.hero_content{
+    width: 50%;
+}
+
+.hero_paragraph{
+    font-size: 14px;
+    margin-bottom: 32px;
+}
+
+.hero h1{
+    font-size: 64px;
+    font-weight: 500;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.hero_description{
+    font-size: 16px; 
+    margin-bottom: 32px;
+}
+
+.hero_buttons{
+    display: flex;
+    gap: 16px;
+}
+
+.left-btn{
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-size: 14px;
+    background-color: black;
+    color: white;
+}
+
+.right-btn{
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-size: 14px;
+    background-color: #f0f0f0;
+    color: black;
+}
+
+.hero_img{
+    width: 45%;
+}
+
+.hero_img img{
+    width: 100%;
+    border-radius: 12px;
 }
