@@ -9,10 +9,10 @@ box-sizing: border-box;
 
 body{
     font-family: "Inter"; sans-serif;
-    background-color: black;
-    color: white;
+    background-color: white;
+    color: black;
     max-width: 1440px;
-    margin: 0 auto
+    margin: 0 auto;
 }
 
 .header{
@@ -20,4 +20,32 @@ body{
     align-items: center;
     gap: 32px;
     padding: 12px 32px;
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.logo img{
+    width: 24px;
+}
+
+.header_menu{
+display: flex;
+font-size: 14px;
+gap: 24px;
+}
+
+a{
+    text-decoration: none;
+    color: inherit;
+}
+
+.search-icon{
+    background: none;
+    border: none;
 }
