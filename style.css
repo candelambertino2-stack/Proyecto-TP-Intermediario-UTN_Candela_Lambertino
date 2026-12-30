@@ -53,6 +53,12 @@ a{
     color: inherit;
 }
 
+.header_buttons{
+    display: flex;
+    gap: 12px;
+    margin-left: auto;
+}
+
 .header_buttons button{
     display: inline-flex;
     align-items: center;
