@@ -31,7 +31,7 @@ body{
 }
 
 .logo img{
-    width: 24px;
+    width: 18px;
 }
 
 .header_menu{
@@ -80,6 +80,11 @@ a{
 .button-child{
     background-color: black;
     color: white;
+}
+
+.menu-check,
+.menu-icon {
+    display: none;
 }
 
 .hero{
@@ -172,7 +177,7 @@ a{
 .card{
     flex: 1;
     display: flex;
-    flex-direction: row;
+    flex-direction: column;
     background-color: #f4f4f4;
     border-radius: 12px;
     overflow: hidden;
@@ -186,7 +191,7 @@ a{
 }
 
 .card h3{
-    font-size: 22px;
+    font-size: 24px;
     font-weight: 500;
     margin: 16px 16px 8px;
 }
@@ -194,12 +199,13 @@ a{
 .card p{
     font-style: italic;
     margin: 0 16px 12px;
+    font-size: 13px;
 }
 
 .card ul{
     margin: 0 16px 20px 36px;
     line-height: 1.5;
-    font-size: 15px;
+    font-size: 14px;
  }
 
 .card-btn{
@@ -215,7 +221,7 @@ a{
     font-size: 14px;
 }
 
-.footer{
+.footer-info{
     display: flex;
     flex-direction: row;
     align-items: center;
@@ -237,12 +243,19 @@ a{
     gap: 16px;   
 }
 
+.cookies{
+    text-decoration: underline;
+    text-decoration-color: #a2a2a2;
+}
+
 .language-footer{
     display: flex;
     align-items: center;
     gap: 6px;
-    background: none;
+    background: #f4f4f4;
     border: none;
+    border-radius: 20px;
+    padding: 8px 16px;
     font-family: inherit;
     font-size: 14px;
     color: inherit;
@@ -251,4 +264,89 @@ a{
 
 .latam_btn{
     color: rgba(128, 128, 128, 0.764);
+}
+
+
+@media screen and (max-width: 1110px) {
+    .header {
+        flex-wrap: wrap;
+    }
+
+.header_menu{
+    display: none;
+    order: 1;
+    width: 100%;
+    flex-direction: column;
+    gap: 16px;
+    padding: 8px 0;
+}
+
+.menu-icon{
+    display: block;
+    font-size: 16px;
+    cursor: pointer;
+    color: #8d8c8c;
+}
+
+.menu-check:checked ~ .header_menu {
+    display: flex;
+  }
+
+  .search-icon{
+    margin-left: auto;
+  }
+
+  .header_buttons{
+    margin-left: 0;
+  }
+}
+
+@media (max-width: 900px) {
+  .hero {
+    flex-direction: column;
+  }
+
+  .hero_content,
+  .hero_img {
+    width: 100%;
+  }
+
+  .cards {
+    flex-direction: column;
+  }
+
+  .footer-info {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 600px) {
+  .header,
+  .hero,
+  .chat-solutions,
+  .footer {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .header_buttons {
+    display: none;
+  }
+
+  .hero h1 {
+    font-size: 36px;
+  }
+
+  .h2-title {
+    font-size: 32px;
+  }
+
+  .hero_buttons {
+    flex-direction: column;
+  }
+
+  .social-media {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
 }
